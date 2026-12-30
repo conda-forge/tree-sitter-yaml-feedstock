@@ -1,6 +1,6 @@
 context:
   name: tree-sitter-yaml
-  version: "0.7.2"
+  version: "0.8.0"
 
 package:
   name: ${{ name|lower }}
@@ -8,12 +8,12 @@ package:
 
 source:
   url: https://github.com/tree-sitter-grammars/tree-sitter-yaml/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: aeaff5731bb8b66c7054c8aed33cd5edea5f4cd2ac71654f3f6c2ba2073d8fac
+  sha256: fa85cc7d8f7510e235325778304df8f184c9500bf9b5de703441fd6624c15a88
 
 build:
   script:
     - ${{ PYTHON }} -m pip install . --no-deps --ignore-installed --no-build-isolation -vv
-  number: 4
+  number: 0
 
 
 requirements:
